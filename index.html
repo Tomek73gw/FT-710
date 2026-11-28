@@ -7,7 +7,7 @@
 <title>FT-710 Panel · SQ3TM</title>
 <style>
 :root{color-scheme:dark;background:#0a1421;color:#e9f2fa;font:17px/1.6 system-ui,sans-serif}*{box-sizing:border-box}body{margin:0}main{max-width:1080px;margin:auto;padding:70px 24px 48px}header{max-width:690px;margin-bottom:38px}h1{font-size:clamp(2.5rem,8vw,4.5rem);line-height:1.02;margin:10px 0 16px;letter-spacing:-.045em}h2{margin:0;font-size:1.5rem}p{color:#bacbd8;margin:8px 0 18px}.operator{color:#73e6cb;font-weight:700;letter-spacing:.09em}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:18px}article{border:1px solid #2d465b;border-radius:15px;background:#102132;padding:24px;display:flex;flex-direction:column}a{color:#86e9d4}a:focus-visible{outline:2px solid #f6c474;outline-offset:4px}.button{color:#06271f;background:#83ecd2;text-decoration:none;font-weight:750;padding:10px 16px;border-radius:8px;align-self:start;margin-top:auto}.meta{display:block;font-size:.9rem;margin-top:10px;color:#a7bed0}.install{margin-top:32px}.install code{padding:3px 5px;background:#162a3a;border-radius:4px;overflow-wrap:anywhere}footer{border-top:1px solid #2d465b;margin-top:36px;padding-top:18px;color:#a7bed0;font-size:.9rem}li{margin-bottom:7px}
-</style>
+.gallery figure{margin:0;min-width:0}.gallery a{display:block;border:1px solid #2d465b;border-radius:10px;overflow:hidden;background:#0b1726}.gallery img{width:100%;height:auto;display:block;aspect-ratio:3/2;object-fit:contain}.gallery figcaption{padding:8px 2px;color:#bacbd8;font-size:.92rem}</style>
 </head>
 <body><main>
 <header><div class="operator">SQ3TM</div><h1>FT-710 Panel</h1><p>Panel do obsługi radia Yaesu FT-710. Sterowanie radiem, wodospad, dekodery CW, RTTY i RADE oraz tester SWR.</p></header>
@@ -24,6 +24,16 @@
 <p>Uruchom instalator na komputerze z Windows. Raspberry Pi musi mieć DragonOS ARM64, włączone SSH i dostęp do internetu.</p>
 <a class="button" href="https://github.com/Tomek73gw/FT-710/releases/latest/download/FT710-Pi4-Zainstaluj-z-Windows.exe">Pobierz instalator zdalny</a>
 <p><a href="https://github.com/Tomek73gw/FT-710/releases/latest/download/Instalacja-Pi4-z-Windows.txt">Instrukcja instalacji z Windows</a></p>
+</section><section class="install" aria-labelledby="screenshots">
+<h2 id="screenshots">Zrzuty ekranu</h2>
+<p>Kliknij zrzut, aby otworzyć go w pełnym rozmiarze.</p>
+<div class="grid gallery">
+<figure><a href="windows-wodospad.png"><img src="windows-wodospad.png" loading="lazy" alt="FT-710 Panel na Windows z widmem RF i zielonym wodospadem"></a><figcaption>Windows · widmo i wodospad</figcaption></figure>
+<figure><a href="pi4-rade.png"><img src="pi4-rade.png" loading="lazy" alt="FT-710 Panel na Pi 4 z ustawieniami cyfrowej mowy RADE i wyboru audio"></a><figcaption>Pi 4 · RADE i ustawienia audio</figcaption></figure>
+<figure><a href="windows-swr.png"><img src="windows-swr.png" loading="lazy" alt="Przykładowy wykres testera SWR na Windows w trybie symulacji"></a><figcaption>Windows · tester SWR (symulacja)</figcaption></figure>
+<figure><a href="pi4-swr.png"><img src="pi4-swr.png" loading="lazy" alt="Przykładowy wykres testera SWR na Raspberry Pi 4 w trybie symulacji"></a><figcaption>Pi 4 · tester SWR (symulacja)</figcaption></figure>
+</div>
 </section><footer>Projekt krótkofalarski SQ3TM</footer>
 </main></body></html>
+
 
