@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pobierz panel krótkofalarski FT-710 SQ3TM dla Windows i Raspberry Pi 4.">
+<title>FT-710 Panel · SQ3TM</title>
+<style>
+:root{color-scheme:dark;background:#0a1421;color:#e9f2fa;font:17px/1.6 system-ui,sans-serif}*{box-sizing:border-box}body{margin:0}main{max-width:1080px;margin:auto;padding:70px 24px 48px}header{max-width:690px;margin-bottom:38px}h1{font-size:clamp(2.5rem,8vw,4.5rem);line-height:1.02;margin:10px 0 16px;letter-spacing:-.045em}h2{margin:0;font-size:1.5rem}p{color:#bacbd8;margin:8px 0 18px}.operator{color:#73e6cb;font-weight:700;letter-spacing:.09em}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:18px}article{border:1px solid #2d465b;border-radius:15px;background:#102132;padding:24px;display:flex;flex-direction:column}a{color:#86e9d4}a:focus-visible{outline:2px solid #f6c474;outline-offset:4px}.button{color:#06271f;background:#83ecd2;text-decoration:none;font-weight:750;padding:10px 16px;border-radius:8px;align-self:start;margin-top:auto}.meta{display:block;font-size:.9rem;margin-top:10px;color:#a7bed0}.install{margin-top:32px}.install code{padding:3px 5px;background:#162a3a;border-radius:4px;overflow-wrap:anywhere}footer{border-top:1px solid #2d465b;margin-top:36px;padding-top:18px;color:#a7bed0;font-size:.9rem}li{margin-bottom:7px}
+</style>
+</head>
+<body><main>
+<header><div class="operator">SQ3TM</div><h1>FT-710 Panel</h1><p>Panel do obsługi radia Yaesu FT-710. Sterowanie radiem, wodospad, dekodery CW, RTTY i RADE oraz tester SWR.</p></header>
+<section class="grid" aria-label="Instalatory">
+<article><h2>Windows</h2><p>64-bitowy instalator z dołączonym Pythonem. Obsługa radia przez USB lub przez panel na Pi. W aplikacji dostępny jest też profil FT-X1.</p><a class="button" href="https://github.com/Tomek73gw/FT-710/releases/latest/download/FT710-Windows-Instalator.exe">Pobierz na Windows</a><span class="meta">EXE · ok. 124 MB</span></article>
+<article><h2>Raspberry Pi 4</h2><p>Pełny instalator aplikacji dla DragonOS w wersji 64-bitowej, ARM64. Instalacja wymaga dostępu do internetu.</p><a class="button" href="https://github.com/Tomek73gw/FT-710/releases/latest/download/FT710-Pi4-DragonOS.zip">Pobierz na Pi 4</a><span class="meta">ZIP · ok. 52 MB</span></article>
+</section>
+<section class="install"><h2>Jak zainstalować</h2><ul>
+<li><strong>Windows.</strong> Zamknij poprzednią wersję programu i uruchom pobrany instalator. Przy połączeniu USB może być potrzebny sterownik radia.</li>
+<li><strong>Pi 4.</strong> Rozpakuj ZIP. Zakończ nadawanie, zamknij panel i w katalogu instalatora uruchom <code>bash FT710-DragonOS-arm64.run</code>. Następnie uruchom ponownie Pi.</li>
+</ul><p>Szczegółowe instrukcje znajdziesz w <a href="https://github.com/Tomek73gw/FT-710/releases/latest">opisie wydania</a>. Możesz też pobrać <a href="https://github.com/Tomek73gw/FT-710/releases/latest/download/SHA256SUMS.txt">sumy kontrolne SHA-256</a>.</p></section>
+<footer>Projekt krótkofalarski SQ3TM</footer>
+</main></body></html>
