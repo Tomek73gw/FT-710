@@ -11,3 +11,7 @@ FT-710 Panel controls the Yaesu FT-710 over USB. It includes an RF spectrum and 
 - **Install on a Pi from Windows**. Enable SSH on the Pi, connect the PC and Pi to the same network, then open the remote installer on the PC and enter the Pi connection details. [Download the remote installer](https://github.com/Tomek73gw/FT-710/releases/latest/download/FT710-Pi4-Zainstaluj-z-Windows.exe)
 
 The current downloads above use the Polish application interface. The download instructions on this page are in English. [Release notes and checksums](https://github.com/Tomek73gw/FT-710/releases/latest)
+
+## English preview
+
+[Download the English preview for Windows and Raspberry Pi 4](https://github.com/Tomek73gw/FT-710/releases/tag/english-preview-2026-12-02). Some labels and messages are still in Polish.
